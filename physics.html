@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Абстрактная физика — Выбор параграфа</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="physics">
+  <div class="decor-layer">
+    <div class="decor-shape decor-shape--circle-large"></div>
+    <div class="decor-shape decor-shape--pill"></div>
+    <div class="decor-shape decor-shape--circle-small"></div>
+  </div>
+
+  <div class="page page--centered">
+    <header class="page-header">
+      <h1 class="title fade-down" id="physics-title">
+        Абстрактная физика
+      </h1>
+      <p class="subtitle fade-down" id="physics-subtitle">
+        Выберите параграф
+      </p>
+    </header>
+
+    <main class="main main--stack">
+      <button class="btn btn--full fade-down" data-paragraph="1" id="paragraph-1-btn">
+        <span class="btn-label">§01</span>
+        <span class="btn-text">Квантовая абстракция</span>
+      </button>
+
+      <button class="btn btn--full fade-down" data-paragraph="2" id="paragraph-2-btn">
+        <span class="btn-label">§02</span>
+        <span class="btn-text">Разветвление времени</span>
+      </button>
+    </main>
+  </div>
+
+  <script src="animations.js"></script>
+</body>
+</html>
